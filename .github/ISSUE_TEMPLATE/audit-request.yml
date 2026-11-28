@@ -1,0 +1,24 @@
+name: 🧪 Audit Request
+description: Request an authorization-integrity review of your agent framework/tool
+labels: [audit-request]
+body:
+  - type: input
+    id: repo
+    attributes: {label: 'Framework / repo URL', placeholder: 'https://github.com/org/repo'}
+    validations: {required: true}
+  - type: dropdown
+    id: pain
+    attributes:
+      label: 'What pain brought you here?'
+      options:
+        - Hard deadline (audit / procurement / insurance / compliance)
+        - Real loss or incident
+        - Regulatory / customer demand
+        - Proactive hardening
+    validations: {required: true}
+  - type: textarea
+    id: scope
+    attributes: {label: 'Scope of concern (tool approval, permissions, recovery flows...)'}
+  - type: textarea
+    id: deadline
+    attributes: {label: 'Timeline / deadline', placeholder: 'e.g. external audit on 2027-01-15'}
