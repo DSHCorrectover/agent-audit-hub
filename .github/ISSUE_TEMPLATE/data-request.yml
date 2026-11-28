@@ -1,0 +1,22 @@
+name: 📦 Data Request
+description: License corpus slices / verdict datasets (benchmarks, compliance, acceptance)
+labels: [data-request]
+body:
+  - type: dropdown
+    id: asset
+    attributes:
+      label: 'Asset of interest'
+      options:
+        - verifier-divergence-corpus (fixed vectors)
+        - Recovery-admission matrix (288 vectors)
+        - MCP census / exposure datasets
+        - Benchmark baseline (229,827 measured)
+        - Custom slice
+    validations: {required: true}
+  - type: textarea
+    id: usecase
+    attributes: {label: 'Intended use (benchmark / compliance tool / acceptance gate...)'}
+    validations: {required: true}
+  - type: textarea
+    id: deadline
+    attributes: {label: 'Timeline'}
