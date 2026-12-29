@@ -34,3 +34,7 @@ Open an issue using the templates:
 
 ---
 中文说明：本社区提供 ①框架审计加固（授权完整性审查+可重放 POC+上游协同修复）②可信数据供给（判定结论+可复现证据，含政府登记数据资产）。点 Issues 用模板发起请求。
+
+---
+
+**Want an independent verdict on your agent's actions?** [Open an Audit Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=audit-request.yml) or a [Data Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=data-request.yml) — offline-replayable evidence packs, no opinions. First-time audit requests are free while the registry is in beta.
