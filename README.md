@@ -1,5 +1,7 @@
 # 🛡️ Agent Audit Hub — Framework Audit & Hardening · Trusted Data Supply
 
+<p align="center"><img src="assets/social-preview.png" alt="Correctover — independently verifiable verdict data for AI agent actions" width="720"></p>
+
 **Correctover = AI Reliability.** We audit agent frameworks for authorization integrity, harden them with replayable POCs, and supply independently verifiable agent-security data. Every deliverable ships with evidence a third party can check — without trusting our systems.
 
 ## What we do
