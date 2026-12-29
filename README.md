@@ -18,7 +18,9 @@ Judgment conclusions + replayable evidence, registered and licensed:
 - `verifier-divergence-corpus` — Ed25519 verifier divergence matrix, fixed vectors (CC0 vectors / MIT checker)
 - `ccs-verifier` (npm) — explicit small-order rejection, deterministic semantics
 - G-Trusted Data Center — 229,827 measured vectors, 215-class taxonomy, government-registered data asset
-- IETF draft-correctover-ccs rev10 — CCS evidence discipline
+- IETF draft-correctover-ccs rev12 — CCS evidence discipline
+
+**Ecosystem adoption — others run on this vocabulary.** In the AP2 (Agent Payments Protocol) official crosswalk, four independent columns (CCS / AMEP / APAF-1 / AER-1) join on three-state verdicts (`verified / violated / unresolved` — unknown outcomes held as a named state, never promoted). Upstream verdict changes are notified downstream first per the joint registration rules (see [AP2#402](https://github.com/google-agentic-commerce/AP2/issues/402), our column: `ccs-ap2-column` rev3, CI-replayed). "Others judge the same way" is not our claim — it is four parties' deployed verifiers.
 
 ## How to request
 
